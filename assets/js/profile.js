@@ -38,7 +38,7 @@ function showPost(index){
   modal.querySelector('.modal-image').alt = post.caption || 'User post';
   modal.querySelector('.modal-user').textContent = activeUser.username;
   modal.querySelector('.modal-caption').textContent = post.caption || '';
-  modal.querySelector('.modal-stats').textContent = `♡ ${compact(post.likes)} likes　▢ ${compact(post.comments)} comments`;
+  modal.querySelector('.modal-stats').innerHTML = `<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg>${compact(post.likes)} likes</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8A8.5 8.5 0 0 1 8.7 3.9a8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></svg>${compact(post.comments)} comments</span>`;
   modal.classList.add('open'); document.body.style.overflow = 'hidden'; modal.querySelector('.modal-close').focus();
 }
 function closePost(){modal.classList.remove('open');document.body.style.overflow='';}
@@ -67,7 +67,7 @@ async function loadProfile(){
     const isOwnProfile = user.username === 'creator001';
     document.querySelector('#profile').innerHTML = `<div class="avatar"><span><img src="${escapeHtml(user.profile_image || `https://picsum.photos/seed/avatar-${user.username}/240/240`)}" alt="${escapeHtml(user.username)} profile photo"></span></div><div><div class="identity"><h1>${escapeHtml(user.username)}</h1>${isOwnProfile ? '' : '<button class="button">Message</button>'}</div><div class="stats"><span><strong>${compact(user.posts.length)}</strong> posts</span><button class="stat-button" data-list="followers"><strong>${compact(user.followers_usernames?.length ?? user.followers)}</strong> followers</button><button class="stat-button" data-list="following"><strong>${compact(user.following_usernames?.length ?? user.followings)}</strong> following</button></div><div class="bio"><strong>${escapeHtml(user.name)}</strong>${escapeHtml(user.bio)}</div></div>`;
     document.querySelectorAll('[data-list]').forEach(button => button.addEventListener('click',()=>openUserList(button.dataset.list)));
-    document.querySelector('#posts').innerHTML = activePosts.map((post, index) => `<article class="tile" tabindex="0" role="button" aria-label="View post ${index + 1}" data-post-index="${index}"><img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.caption)}" loading="lazy"><div class="caption">${escapeHtml(post.caption)}<br>♡ ${compact(post.likes)}　▢ ${compact(post.comments)}</div></article>`).join('');
+    document.querySelector('#posts').innerHTML = activePosts.map((post, index) => `<article class="tile" tabindex="0" role="button" aria-label="View post ${index + 1}" data-post-index="${index}"><img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.caption)}" loading="lazy"><div class="caption">${escapeHtml(post.caption)}<br>${compact(post.likes)} likes · ${compact(post.comments)} comments</div></article>`).join('');
     document.querySelector('#posts').addEventListener('click', event => {const tile=event.target.closest('[data-post-index]');if(tile)showPost(Number(tile.dataset.postIndex));});
     document.querySelector('#posts').addEventListener('keydown', event => {const tile=event.target.closest('[data-post-index]');if(tile&&(event.key==='Enter'||event.key===' ')){event.preventDefault();showPost(Number(tile.dataset.postIndex));}});
   } catch(error) {

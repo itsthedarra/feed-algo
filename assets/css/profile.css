@@ -399,3 +399,40 @@ main {
     right:7px
   }
 }
+
+.list-card header button,
+.modal-close,
+.modal-nav {
+  display: grid;
+  place-items: center;
+}
+
+.list-card header button svg,
+.modal-close svg,
+.modal-nav svg,
+.modal-stats svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.modal-close svg {
+  width: 28px;
+  height: 28px;
+}
+
+.modal-stats {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.modal-stats span {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
