@@ -1,0 +1,929 @@
+{
+  "user-id": 85,
+  "username": "creator085",
+  "name": "Ethan Reed",
+  "bio": "Books, good food, and slow weekends.",
+  "followers": 11628,
+  "followings": 676,
+  "profile": "https://example.com/creator085",
+  "posts": [
+    {
+      "post-id": 85001,
+      "user-id": 85,
+      "caption": "Taking the scenic route.",
+      "image": "https://picsum.photos/seed/user85post1/800/800",
+      "likes": 2973,
+      "comments": 57,
+      "tags": [
+        "moments",
+        "explore"
+      ],
+      "shares": 118,
+      "saves": 177,
+      "publishedAt": "2026-12-14T17:33:02+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 0.784,
+          "comments": 0.39,
+          "shares": 1,
+          "saves": 1
+        },
+        "engagementScore": 0.7738,
+        "ageHours": 55.89,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.199,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 1.0,
+        "score": 0.5297
+      }
+    },
+    {
+      "post-id": 85002,
+      "user-id": 85,
+      "caption": "Could stay here forever.",
+      "image": "https://picsum.photos/seed/user85post2/800/800",
+      "likes": 635,
+      "comments": 175,
+      "tags": [
+        "everyday",
+        "photo"
+      ],
+      "shares": 137,
+      "saves": 275,
+      "publishedAt": "2026-12-16T03:53:00+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 0.167,
+          "comments": 0.875,
+          "shares": 1,
+          "saves": 1
+        },
+        "engagementScore": 0.7959,
+        "ageHours": 21.56,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.5365,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 1.0,
+        "score": 0.6196
+      }
+    },
+    {
+      "post-id": 85003,
+      "user-id": 85,
+      "caption": "Could stay here forever.",
+      "image": "https://picsum.photos/seed/user85post3/800/800",
+      "likes": 2361,
+      "comments": 125,
+      "tags": [
+        "explore",
+        "inspiration"
+      ],
+      "shares": 153,
+      "saves": 292,
+      "publishedAt": "2026-12-15T04:42:48+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 0.854,
+          "comments": 1,
+          "shares": 1,
+          "saves": 1
+        },
+        "engagementScore": 0.9708,
+        "ageHours": 44.73,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.2748,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 1.0,
+        "score": 0.5979
+      }
+    },
+    {
+      "post-id": 85004,
+      "user-id": 85,
+      "caption": "Taking the scenic route.",
+      "image": "https://picsum.photos/seed/user85post4/800/800",
+      "likes": 908,
+      "comments": 145,
+      "tags": [
+        "everyday",
+        "moments"
+      ],
+      "shares": 1,
+      "saves": 287,
+      "publishedAt": "2026-12-16T18:30:20+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 0.311,
+          "comments": 0.879,
+          "shares": 0.01,
+          "saves": 1
+        },
+        "engagementScore": 0.5289,
+        "ageHours": 6.94,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.8184,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 1.0,
+        "score": 0.6234
+      }
+    },
+    {
+      "post-id": 85005,
+      "user-id": 85,
+      "caption": "Taking the scenic route.",
+      "image": "https://picsum.photos/seed/user85post5/800/800",
+      "likes": 2807,
+      "comments": 6,
+      "tags": [
+        "everyday",
+        "weekend"
+      ],
+      "shares": 199,
+      "saves": 246,
+      "publishedAt": "2026-12-14T07:46:37+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 0.77,
+          "comments": 0.057,
+          "shares": 1,
+          "saves": 1
+        },
+        "engagementScore": 0.6711,
+        "ageHours": 65.67,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.1501,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 1.0,
+        "score": 0.4918
+      }
+    },
+    {
+      "post-id": 85006,
+      "user-id": 85,
+      "caption": "A little moment from today.",
+      "image": "https://picsum.photos/seed/user85post6/800/800",
+      "likes": 453,
+      "comments": 196,
+      "tags": [
+        "travel",
+        "explore"
+      ],
+      "shares": 32,
+      "saves": 213,
+      "publishedAt": "2026-12-14T07:25:49+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 0.313,
+          "comments": 1,
+          "shares": 0.32,
+          "saves": 1
+        },
+        "engagementScore": 0.6586,
+        "ageHours": 66.01,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.1486,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 1.0,
+        "score": 0.4883
+      }
+    },
+    {
+      "post-id": 85007,
+      "user-id": 85,
+      "caption": "A little moment from today.",
+      "image": "https://picsum.photos/seed/user85post7/800/800",
+      "likes": 1990,
+      "comments": 282,
+      "tags": [
+        "travel",
+        "weekend"
+      ],
+      "shares": 41,
+      "saves": 5,
+      "publishedAt": "2026-12-15T12:46:14+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 1,
+          "comments": 1,
+          "shares": 0.41,
+          "saves": 0.033
+        },
+        "engagementScore": 0.6296,
+        "ageHours": 36.67,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.3467,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 1.0,
+        "score": 0.5306
+      }
+    },
+    {
+      "post-id": 85008,
+      "user-id": 85,
+      "caption": "A small dose of inspiration.",
+      "image": "https://picsum.photos/seed/user85post8/800/800",
+      "likes": 261,
+      "comments": 165,
+      "tags": [
+        "life",
+        "weekend"
+      ],
+      "shares": 172,
+      "saves": 281,
+      "publishedAt": "2026-12-16T03:26:12+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 0.091,
+          "comments": 1,
+          "shares": 1,
+          "saves": 1
+        },
+        "engagementScore": 0.8182,
+        "ageHours": 22.01,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.5296,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 0.5,
+        "score": 0.5485
+      }
+    },
+    {
+      "post-id": 85009,
+      "user-id": 85,
+      "caption": "Finding beauty in the everyday.",
+      "image": "https://picsum.photos/seed/user85post9/800/800",
+      "likes": 2187,
+      "comments": 208,
+      "tags": [
+        "moments",
+        "travel"
+      ],
+      "shares": 196,
+      "saves": 81,
+      "publishedAt": "2026-12-16T19:54:56+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 1,
+          "comments": 1,
+          "shares": 1,
+          "saves": 0.54
+        },
+        "engagementScore": 0.908,
+        "ageHours": 5.53,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.8524,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 1.0,
+        "score": 0.7266
+      }
+    },
+    {
+      "post-id": 85010,
+      "user-id": 85,
+      "caption": "Good light, good company.",
+      "image": "https://picsum.photos/seed/user85post10/800/800",
+      "likes": 3093,
+      "comments": 157,
+      "tags": [
+        "moments",
+        "life"
+      ],
+      "shares": 40,
+      "saves": 88,
+      "publishedAt": "2026-12-15T14:39:49+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 0.944,
+          "comments": 1,
+          "shares": 0.4,
+          "saves": 0.587
+        },
+        "engagementScore": 0.7262,
+        "ageHours": 34.78,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.3662,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 0.5,
+        "score": 0.4846
+      }
+    },
+    {
+      "post-id": 85011,
+      "user-id": 85,
+      "caption": "One for the memory book.",
+      "image": "https://picsum.photos/seed/user85post11/800/800",
+      "likes": 736,
+      "comments": 17,
+      "tags": [
+        "life",
+        "explore"
+      ],
+      "shares": 63,
+      "saves": 126,
+      "publishedAt": "2026-12-15T14:44:26+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 0.187,
+          "comments": 0.179,
+          "shares": 0.63,
+          "saves": 0.84
+        },
+        "engagementScore": 0.4481,
+        "ageHours": 34.7,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.367,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 0.5,
+        "score": 0.4153
+      }
+    },
+    {
+      "post-id": 85012,
+      "user-id": 85,
+      "caption": "A small dose of inspiration.",
+      "image": "https://picsum.photos/seed/user85post12/800/800",
+      "likes": 4768,
+      "comments": 232,
+      "tags": [
+        "travel",
+        "life"
+      ],
+      "shares": 199,
+      "saves": 141,
+      "publishedAt": "2026-12-16T11:21:10+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 1,
+          "comments": 1,
+          "shares": 1,
+          "saves": 0.94
+        },
+        "engagementScore": 0.988,
+        "ageHours": 14.09,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.6657,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 0.5,
+        "score": 0.625
+      }
+    },
+    {
+      "post-id": 85013,
+      "user-id": 85,
+      "caption": "Finding beauty in the everyday.",
+      "image": "https://picsum.photos/seed/user85post13/800/800",
+      "likes": 322,
+      "comments": 5,
+      "tags": [
+        "photo",
+        "moments"
+      ],
+      "shares": 40,
+      "saves": 29,
+      "publishedAt": "2026-12-14T02:38:34+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 0.141,
+          "comments": 0.05,
+          "shares": 0.4,
+          "saves": 0.193
+        },
+        "engagementScore": 0.2018,
+        "ageHours": 70.8,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.1294,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 1.0,
+        "score": 0.3693
+      }
+    },
+    {
+      "post-id": 85014,
+      "user-id": 85,
+      "caption": "Good light, good company.",
+      "image": "https://picsum.photos/seed/user85post14/800/800",
+      "likes": 2716,
+      "comments": 43,
+      "tags": [
+        "inspiration",
+        "moments"
+      ],
+      "shares": 46,
+      "saves": 10,
+      "publishedAt": "2026-12-15T16:14:56+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 0.823,
+          "comments": 0.229,
+          "shares": 0.46,
+          "saves": 0.067
+        },
+        "engagementScore": 0.3847,
+        "ageHours": 33.19,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.3834,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 1.0,
+        "score": 0.4786
+      }
+    },
+    {
+      "post-id": 85015,
+      "user-id": 85,
+      "caption": "One for the memory book.",
+      "image": "https://picsum.photos/seed/user85post15/800/800",
+      "likes": 3975,
+      "comments": 135,
+      "tags": [
+        "inspiration",
+        "travel"
+      ],
+      "shares": 35,
+      "saves": 89,
+      "publishedAt": "2026-12-13T04:40:09+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 1,
+          "comments": 1,
+          "shares": 0.35,
+          "saves": 0.593
+        },
+        "engagementScore": 0.7236,
+        "ageHours": 92.77,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.0686,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 1.0,
+        "score": 0.4846
+      }
+    },
+    {
+      "post-id": 85016,
+      "user-id": 85,
+      "caption": "Good light, good company.",
+      "image": "https://picsum.photos/seed/user85post16/800/800",
+      "likes": 3481,
+      "comments": 70,
+      "tags": [
+        "photo",
+        "weekend"
+      ],
+      "shares": 94,
+      "saves": 133,
+      "publishedAt": "2026-12-16T08:10:25+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 1,
+          "comments": 1,
+          "shares": 0.94,
+          "saves": 0.887
+        },
+        "engagementScore": 0.9594,
+        "ageHours": 17.27,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.6073,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 1.0,
+        "score": 0.6782
+      }
+    },
+    {
+      "post-id": 85017,
+      "user-id": 85,
+      "caption": "Good light, good company.",
+      "image": "https://picsum.photos/seed/user85post17/800/800",
+      "likes": 2860,
+      "comments": 126,
+      "tags": [
+        "photo",
+        "everyday"
+      ],
+      "shares": 101,
+      "saves": 37,
+      "publishedAt": "2026-12-13T04:32:45+00:00",
+      "ranking": {
+        "weights": {
+          "relationship": 0.35,
+          "engagement": 0.25,
+          "freshness": 0.25,
+          "relevance": 0.15
+        },
+        "relationshipSignals": {
+          "likes": 0.2,
+          "comments": 0.615,
+          "shares": 0.107,
+          "profileVisits": 0.905,
+          "directMessages": 0.192
+        },
+        "relationshipScore": 0.3901,
+        "engagementSignals": {
+          "likes": 0.845,
+          "comments": 0.704,
+          "shares": 1,
+          "saves": 0.247
+        },
+        "engagementScore": 0.7296,
+        "ageHours": 92.9,
+        "freshnessHalfLifeHours": 24,
+        "freshnessScore": 0.0684,
+        "interestTags": [
+          "everyday",
+          "explore",
+          "inspiration",
+          "moments",
+          "photo",
+          "travel",
+          "weekend"
+        ],
+        "relevanceScore": 1.0,
+        "score": 0.486
+      }
+    }
+  ],
+  "following_usernames": [
+    "creator008",
+    "creator100",
+    "creator080",
+    "creator055",
+    "creator023",
+    "creator068",
+    "creator020",
+    "creator057",
+    "creator097",
+    "creator019",
+    "creator031",
+    "creator050",
+    "creator032",
+    "creator051",
+    "creator052",
+    "creator088",
+    "creator005"
+  ],
+  "followers_usernames": [
+    "creator088",
+    "creator020",
+    "creator045",
+    "creator067",
+    "creator070",
+    "creator072",
+    "creator032",
+    "creator004",
+    "creator052",
+    "creator026",
+    "creator063",
+    "creator037"
+  ],
+  "profile_image": "https://picsum.photos/seed/avatar-creator085/240/240"
+}

@@ -1,0 +1,1002 @@
+[
+  {
+    "user-id": 1,
+    "username": "creator001",
+    "name": "Alex Rivera",
+    "bio": "Sharing small moments and big adventures.",
+    "followers": 120,
+    "followings": 80,
+    "profile": "https://example.com/creator001",
+    "posts": "users/creator001.json"
+  },
+  {
+    "user-id": 2,
+    "username": "creator002",
+    "name": "Maya Rivera",
+    "bio": "Making things, learning as I go.",
+    "followers": 257,
+    "followings": 109,
+    "profile": "https://example.com/creator002",
+    "posts": "users/creator002.json"
+  },
+  {
+    "user-id": 3,
+    "username": "creator003",
+    "name": "Noah Rivera",
+    "bio": "Coffee, creativity, and a little sunshine.",
+    "followers": 394,
+    "followings": 138,
+    "profile": "https://example.com/creator003",
+    "posts": "users/creator003.json"
+  },
+  {
+    "user-id": 4,
+    "username": "creator004",
+    "name": "Sofia Rivera",
+    "bio": "Exploring new places one day at a time.",
+    "followers": 531,
+    "followings": 167,
+    "profile": "https://example.com/creator004",
+    "posts": "users/creator004.json"
+  },
+  {
+    "user-id": 5,
+    "username": "creator005",
+    "name": "Ethan Rivera",
+    "bio": "Books, good food, and slow weekends.",
+    "followers": 668,
+    "followings": 196,
+    "profile": "https://example.com/creator005",
+    "posts": "users/creator005.json"
+  },
+  {
+    "user-id": 6,
+    "username": "creator006",
+    "name": "Ava Rivera",
+    "bio": "Photographer | collecting stories everywhere.",
+    "followers": 805,
+    "followings": 225,
+    "profile": "https://example.com/creator006",
+    "posts": "users/creator006.json"
+  },
+  {
+    "user-id": 7,
+    "username": "creator007",
+    "name": "Leo Rivera",
+    "bio": "Here for the colors and the curious.",
+    "followers": 942,
+    "followings": 254,
+    "profile": "https://example.com/creator007",
+    "posts": "users/creator007.json"
+  },
+  {
+    "user-id": 8,
+    "username": "creator008",
+    "name": "Zara Rivera",
+    "bio": "Daily inspiration from my corner of the world.",
+    "followers": 1079,
+    "followings": 283,
+    "profile": "https://example.com/creator008",
+    "posts": "users/creator008.json"
+  },
+  {
+    "user-id": 9,
+    "username": "creator009",
+    "name": "Kai Rivera",
+    "bio": "Design, nature, and everything in between.",
+    "followers": 1216,
+    "followings": 312,
+    "profile": "https://example.com/creator009",
+    "posts": "users/creator009.json"
+  },
+  {
+    "user-id": 10,
+    "username": "creator010",
+    "name": "Nina Rivera",
+    "bio": "Finding beauty in the everyday.",
+    "followers": 1353,
+    "followings": 341,
+    "profile": "https://example.com/creator010",
+    "posts": "users/creator010.json"
+  },
+  {
+    "user-id": 11,
+    "username": "creator011",
+    "name": "Alex Chen",
+    "bio": "Sharing small moments and big adventures.",
+    "followers": 1490,
+    "followings": 370,
+    "profile": "https://example.com/creator011",
+    "posts": "users/creator011.json"
+  },
+  {
+    "user-id": 12,
+    "username": "creator012",
+    "name": "Maya Chen",
+    "bio": "Making things, learning as I go.",
+    "followers": 1627,
+    "followings": 399,
+    "profile": "https://example.com/creator012",
+    "posts": "users/creator012.json"
+  },
+  {
+    "user-id": 13,
+    "username": "creator013",
+    "name": "Noah Chen",
+    "bio": "Coffee, creativity, and a little sunshine.",
+    "followers": 1764,
+    "followings": 428,
+    "profile": "https://example.com/creator013",
+    "posts": "users/creator013.json"
+  },
+  {
+    "user-id": 14,
+    "username": "creator014",
+    "name": "Sofia Chen",
+    "bio": "Exploring new places one day at a time.",
+    "followers": 1901,
+    "followings": 457,
+    "profile": "https://example.com/creator014",
+    "posts": "users/creator014.json"
+  },
+  {
+    "user-id": 15,
+    "username": "creator015",
+    "name": "Ethan Chen",
+    "bio": "Books, good food, and slow weekends.",
+    "followers": 2038,
+    "followings": 486,
+    "profile": "https://example.com/creator015",
+    "posts": "users/creator015.json"
+  },
+  {
+    "user-id": 16,
+    "username": "creator016",
+    "name": "Ava Chen",
+    "bio": "Photographer | collecting stories everywhere.",
+    "followers": 2175,
+    "followings": 515,
+    "profile": "https://example.com/creator016",
+    "posts": "users/creator016.json"
+  },
+  {
+    "user-id": 17,
+    "username": "creator017",
+    "name": "Leo Chen",
+    "bio": "Here for the colors and the curious.",
+    "followers": 2312,
+    "followings": 544,
+    "profile": "https://example.com/creator017",
+    "posts": "users/creator017.json"
+  },
+  {
+    "user-id": 18,
+    "username": "creator018",
+    "name": "Zara Chen",
+    "bio": "Daily inspiration from my corner of the world.",
+    "followers": 2449,
+    "followings": 573,
+    "profile": "https://example.com/creator018",
+    "posts": "users/creator018.json"
+  },
+  {
+    "user-id": 19,
+    "username": "creator019",
+    "name": "Kai Chen",
+    "bio": "Design, nature, and everything in between.",
+    "followers": 2586,
+    "followings": 602,
+    "profile": "https://example.com/creator019",
+    "posts": "users/creator019.json"
+  },
+  {
+    "user-id": 20,
+    "username": "creator020",
+    "name": "Nina Chen",
+    "bio": "Finding beauty in the everyday.",
+    "followers": 2723,
+    "followings": 631,
+    "profile": "https://example.com/creator020",
+    "posts": "users/creator020.json"
+  },
+  {
+    "user-id": 21,
+    "username": "creator021",
+    "name": "Alex Patel",
+    "bio": "Sharing small moments and big adventures.",
+    "followers": 2860,
+    "followings": 660,
+    "profile": "https://example.com/creator021",
+    "posts": "users/creator021.json"
+  },
+  {
+    "user-id": 22,
+    "username": "creator022",
+    "name": "Maya Patel",
+    "bio": "Making things, learning as I go.",
+    "followers": 2997,
+    "followings": 689,
+    "profile": "https://example.com/creator022",
+    "posts": "users/creator022.json"
+  },
+  {
+    "user-id": 23,
+    "username": "creator023",
+    "name": "Noah Patel",
+    "bio": "Coffee, creativity, and a little sunshine.",
+    "followers": 3134,
+    "followings": 718,
+    "profile": "https://example.com/creator023",
+    "posts": "users/creator023.json"
+  },
+  {
+    "user-id": 24,
+    "username": "creator024",
+    "name": "Sofia Patel",
+    "bio": "Exploring new places one day at a time.",
+    "followers": 3271,
+    "followings": 747,
+    "profile": "https://example.com/creator024",
+    "posts": "users/creator024.json"
+  },
+  {
+    "user-id": 25,
+    "username": "creator025",
+    "name": "Ethan Patel",
+    "bio": "Books, good food, and slow weekends.",
+    "followers": 3408,
+    "followings": 776,
+    "profile": "https://example.com/creator025",
+    "posts": "users/creator025.json"
+  },
+  {
+    "user-id": 26,
+    "username": "creator026",
+    "name": "Ava Patel",
+    "bio": "Photographer | collecting stories everywhere.",
+    "followers": 3545,
+    "followings": 805,
+    "profile": "https://example.com/creator026",
+    "posts": "users/creator026.json"
+  },
+  {
+    "user-id": 27,
+    "username": "creator027",
+    "name": "Leo Patel",
+    "bio": "Here for the colors and the curious.",
+    "followers": 3682,
+    "followings": 834,
+    "profile": "https://example.com/creator027",
+    "posts": "users/creator027.json"
+  },
+  {
+    "user-id": 28,
+    "username": "creator028",
+    "name": "Zara Patel",
+    "bio": "Daily inspiration from my corner of the world.",
+    "followers": 3819,
+    "followings": 863,
+    "profile": "https://example.com/creator028",
+    "posts": "users/creator028.json"
+  },
+  {
+    "user-id": 29,
+    "username": "creator029",
+    "name": "Kai Patel",
+    "bio": "Design, nature, and everything in between.",
+    "followers": 3956,
+    "followings": 892,
+    "profile": "https://example.com/creator029",
+    "posts": "users/creator029.json"
+  },
+  {
+    "user-id": 30,
+    "username": "creator030",
+    "name": "Nina Patel",
+    "bio": "Finding beauty in the everyday.",
+    "followers": 4093,
+    "followings": 921,
+    "profile": "https://example.com/creator030",
+    "posts": "users/creator030.json"
+  },
+  {
+    "user-id": 31,
+    "username": "creator031",
+    "name": "Alex Kim",
+    "bio": "Sharing small moments and big adventures.",
+    "followers": 4230,
+    "followings": 950,
+    "profile": "https://example.com/creator031",
+    "posts": "users/creator031.json"
+  },
+  {
+    "user-id": 32,
+    "username": "creator032",
+    "name": "Maya Kim",
+    "bio": "Making things, learning as I go.",
+    "followers": 4367,
+    "followings": 979,
+    "profile": "https://example.com/creator032",
+    "posts": "users/creator032.json"
+  },
+  {
+    "user-id": 33,
+    "username": "creator033",
+    "name": "Noah Kim",
+    "bio": "Coffee, creativity, and a little sunshine.",
+    "followers": 4504,
+    "followings": 88,
+    "profile": "https://example.com/creator033",
+    "posts": "users/creator033.json"
+  },
+  {
+    "user-id": 34,
+    "username": "creator034",
+    "name": "Sofia Kim",
+    "bio": "Exploring new places one day at a time.",
+    "followers": 4641,
+    "followings": 117,
+    "profile": "https://example.com/creator034",
+    "posts": "users/creator034.json"
+  },
+  {
+    "user-id": 35,
+    "username": "creator035",
+    "name": "Ethan Kim",
+    "bio": "Books, good food, and slow weekends.",
+    "followers": 4778,
+    "followings": 146,
+    "profile": "https://example.com/creator035",
+    "posts": "users/creator035.json"
+  },
+  {
+    "user-id": 36,
+    "username": "creator036",
+    "name": "Ava Kim",
+    "bio": "Photographer | collecting stories everywhere.",
+    "followers": 4915,
+    "followings": 175,
+    "profile": "https://example.com/creator036",
+    "posts": "users/creator036.json"
+  },
+  {
+    "user-id": 37,
+    "username": "creator037",
+    "name": "Leo Kim",
+    "bio": "Here for the colors and the curious.",
+    "followers": 5052,
+    "followings": 204,
+    "profile": "https://example.com/creator037",
+    "posts": "users/creator037.json"
+  },
+  {
+    "user-id": 38,
+    "username": "creator038",
+    "name": "Zara Kim",
+    "bio": "Daily inspiration from my corner of the world.",
+    "followers": 5189,
+    "followings": 233,
+    "profile": "https://example.com/creator038",
+    "posts": "users/creator038.json"
+  },
+  {
+    "user-id": 39,
+    "username": "creator039",
+    "name": "Kai Kim",
+    "bio": "Design, nature, and everything in between.",
+    "followers": 5326,
+    "followings": 262,
+    "profile": "https://example.com/creator039",
+    "posts": "users/creator039.json"
+  },
+  {
+    "user-id": 40,
+    "username": "creator040",
+    "name": "Nina Kim",
+    "bio": "Finding beauty in the everyday.",
+    "followers": 5463,
+    "followings": 291,
+    "profile": "https://example.com/creator040",
+    "posts": "users/creator040.json"
+  },
+  {
+    "user-id": 41,
+    "username": "creator041",
+    "name": "Alex Brooks",
+    "bio": "Sharing small moments and big adventures.",
+    "followers": 5600,
+    "followings": 320,
+    "profile": "https://example.com/creator041",
+    "posts": "users/creator041.json"
+  },
+  {
+    "user-id": 42,
+    "username": "creator042",
+    "name": "Maya Brooks",
+    "bio": "Making things, learning as I go.",
+    "followers": 5737,
+    "followings": 349,
+    "profile": "https://example.com/creator042",
+    "posts": "users/creator042.json"
+  },
+  {
+    "user-id": 43,
+    "username": "creator043",
+    "name": "Noah Brooks",
+    "bio": "Coffee, creativity, and a little sunshine.",
+    "followers": 5874,
+    "followings": 378,
+    "profile": "https://example.com/creator043",
+    "posts": "users/creator043.json"
+  },
+  {
+    "user-id": 44,
+    "username": "creator044",
+    "name": "Sofia Brooks",
+    "bio": "Exploring new places one day at a time.",
+    "followers": 6011,
+    "followings": 407,
+    "profile": "https://example.com/creator044",
+    "posts": "users/creator044.json"
+  },
+  {
+    "user-id": 45,
+    "username": "creator045",
+    "name": "Ethan Brooks",
+    "bio": "Books, good food, and slow weekends.",
+    "followers": 6148,
+    "followings": 436,
+    "profile": "https://example.com/creator045",
+    "posts": "users/creator045.json"
+  },
+  {
+    "user-id": 46,
+    "username": "creator046",
+    "name": "Ava Brooks",
+    "bio": "Photographer | collecting stories everywhere.",
+    "followers": 6285,
+    "followings": 465,
+    "profile": "https://example.com/creator046",
+    "posts": "users/creator046.json"
+  },
+  {
+    "user-id": 47,
+    "username": "creator047",
+    "name": "Leo Brooks",
+    "bio": "Here for the colors and the curious.",
+    "followers": 6422,
+    "followings": 494,
+    "profile": "https://example.com/creator047",
+    "posts": "users/creator047.json"
+  },
+  {
+    "user-id": 48,
+    "username": "creator048",
+    "name": "Zara Brooks",
+    "bio": "Daily inspiration from my corner of the world.",
+    "followers": 6559,
+    "followings": 523,
+    "profile": "https://example.com/creator048",
+    "posts": "users/creator048.json"
+  },
+  {
+    "user-id": 49,
+    "username": "creator049",
+    "name": "Kai Brooks",
+    "bio": "Design, nature, and everything in between.",
+    "followers": 6696,
+    "followings": 552,
+    "profile": "https://example.com/creator049",
+    "posts": "users/creator049.json"
+  },
+  {
+    "user-id": 50,
+    "username": "creator050",
+    "name": "Nina Brooks",
+    "bio": "Finding beauty in the everyday.",
+    "followers": 6833,
+    "followings": 581,
+    "profile": "https://example.com/creator050",
+    "posts": "users/creator050.json"
+  },
+  {
+    "user-id": 51,
+    "username": "creator051",
+    "name": "Alex Garcia",
+    "bio": "Sharing small moments and big adventures.",
+    "followers": 6970,
+    "followings": 610,
+    "profile": "https://example.com/creator051",
+    "posts": "users/creator051.json"
+  },
+  {
+    "user-id": 52,
+    "username": "creator052",
+    "name": "Maya Garcia",
+    "bio": "Making things, learning as I go.",
+    "followers": 7107,
+    "followings": 639,
+    "profile": "https://example.com/creator052",
+    "posts": "users/creator052.json"
+  },
+  {
+    "user-id": 53,
+    "username": "creator053",
+    "name": "Noah Garcia",
+    "bio": "Coffee, creativity, and a little sunshine.",
+    "followers": 7244,
+    "followings": 668,
+    "profile": "https://example.com/creator053",
+    "posts": "users/creator053.json"
+  },
+  {
+    "user-id": 54,
+    "username": "creator054",
+    "name": "Sofia Garcia",
+    "bio": "Exploring new places one day at a time.",
+    "followers": 7381,
+    "followings": 697,
+    "profile": "https://example.com/creator054",
+    "posts": "users/creator054.json"
+  },
+  {
+    "user-id": 55,
+    "username": "creator055",
+    "name": "Ethan Garcia",
+    "bio": "Books, good food, and slow weekends.",
+    "followers": 7518,
+    "followings": 726,
+    "profile": "https://example.com/creator055",
+    "posts": "users/creator055.json"
+  },
+  {
+    "user-id": 56,
+    "username": "creator056",
+    "name": "Ava Garcia",
+    "bio": "Photographer | collecting stories everywhere.",
+    "followers": 7655,
+    "followings": 755,
+    "profile": "https://example.com/creator056",
+    "posts": "users/creator056.json"
+  },
+  {
+    "user-id": 57,
+    "username": "creator057",
+    "name": "Leo Garcia",
+    "bio": "Here for the colors and the curious.",
+    "followers": 7792,
+    "followings": 784,
+    "profile": "https://example.com/creator057",
+    "posts": "users/creator057.json"
+  },
+  {
+    "user-id": 58,
+    "username": "creator058",
+    "name": "Zara Garcia",
+    "bio": "Daily inspiration from my corner of the world.",
+    "followers": 7929,
+    "followings": 813,
+    "profile": "https://example.com/creator058",
+    "posts": "users/creator058.json"
+  },
+  {
+    "user-id": 59,
+    "username": "creator059",
+    "name": "Kai Garcia",
+    "bio": "Design, nature, and everything in between.",
+    "followers": 8066,
+    "followings": 842,
+    "profile": "https://example.com/creator059",
+    "posts": "users/creator059.json"
+  },
+  {
+    "user-id": 60,
+    "username": "creator060",
+    "name": "Nina Garcia",
+    "bio": "Finding beauty in the everyday.",
+    "followers": 8203,
+    "followings": 871,
+    "profile": "https://example.com/creator060",
+    "posts": "users/creator060.json"
+  },
+  {
+    "user-id": 61,
+    "username": "creator061",
+    "name": "Alex Morgan",
+    "bio": "Sharing small moments and big adventures.",
+    "followers": 8340,
+    "followings": 900,
+    "profile": "https://example.com/creator061",
+    "posts": "users/creator061.json"
+  },
+  {
+    "user-id": 62,
+    "username": "creator062",
+    "name": "Maya Morgan",
+    "bio": "Making things, learning as I go.",
+    "followers": 8477,
+    "followings": 929,
+    "profile": "https://example.com/creator062",
+    "posts": "users/creator062.json"
+  },
+  {
+    "user-id": 63,
+    "username": "creator063",
+    "name": "Noah Morgan",
+    "bio": "Coffee, creativity, and a little sunshine.",
+    "followers": 8614,
+    "followings": 958,
+    "profile": "https://example.com/creator063",
+    "posts": "users/creator063.json"
+  },
+  {
+    "user-id": 64,
+    "username": "creator064",
+    "name": "Sofia Morgan",
+    "bio": "Exploring new places one day at a time.",
+    "followers": 8751,
+    "followings": 987,
+    "profile": "https://example.com/creator064",
+    "posts": "users/creator064.json"
+  },
+  {
+    "user-id": 65,
+    "username": "creator065",
+    "name": "Ethan Morgan",
+    "bio": "Books, good food, and slow weekends.",
+    "followers": 8888,
+    "followings": 96,
+    "profile": "https://example.com/creator065",
+    "posts": "users/creator065.json"
+  },
+  {
+    "user-id": 66,
+    "username": "creator066",
+    "name": "Ava Morgan",
+    "bio": "Photographer | collecting stories everywhere.",
+    "followers": 9025,
+    "followings": 125,
+    "profile": "https://example.com/creator066",
+    "posts": "users/creator066.json"
+  },
+  {
+    "user-id": 67,
+    "username": "creator067",
+    "name": "Leo Morgan",
+    "bio": "Here for the colors and the curious.",
+    "followers": 9162,
+    "followings": 154,
+    "profile": "https://example.com/creator067",
+    "posts": "users/creator067.json"
+  },
+  {
+    "user-id": 68,
+    "username": "creator068",
+    "name": "Zara Morgan",
+    "bio": "Daily inspiration from my corner of the world.",
+    "followers": 9299,
+    "followings": 183,
+    "profile": "https://example.com/creator068",
+    "posts": "users/creator068.json"
+  },
+  {
+    "user-id": 69,
+    "username": "creator069",
+    "name": "Kai Morgan",
+    "bio": "Design, nature, and everything in between.",
+    "followers": 9436,
+    "followings": 212,
+    "profile": "https://example.com/creator069",
+    "posts": "users/creator069.json"
+  },
+  {
+    "user-id": 70,
+    "username": "creator070",
+    "name": "Nina Morgan",
+    "bio": "Finding beauty in the everyday.",
+    "followers": 9573,
+    "followings": 241,
+    "profile": "https://example.com/creator070",
+    "posts": "users/creator070.json"
+  },
+  {
+    "user-id": 71,
+    "username": "creator071",
+    "name": "Alex Ali",
+    "bio": "Sharing small moments and big adventures.",
+    "followers": 9710,
+    "followings": 270,
+    "profile": "https://example.com/creator071",
+    "posts": "users/creator071.json"
+  },
+  {
+    "user-id": 72,
+    "username": "creator072",
+    "name": "Maya Ali",
+    "bio": "Making things, learning as I go.",
+    "followers": 9847,
+    "followings": 299,
+    "profile": "https://example.com/creator072",
+    "posts": "users/creator072.json"
+  },
+  {
+    "user-id": 73,
+    "username": "creator073",
+    "name": "Noah Ali",
+    "bio": "Coffee, creativity, and a little sunshine.",
+    "followers": 9984,
+    "followings": 328,
+    "profile": "https://example.com/creator073",
+    "posts": "users/creator073.json"
+  },
+  {
+    "user-id": 74,
+    "username": "creator074",
+    "name": "Sofia Ali",
+    "bio": "Exploring new places one day at a time.",
+    "followers": 10121,
+    "followings": 357,
+    "profile": "https://example.com/creator074",
+    "posts": "users/creator074.json"
+  },
+  {
+    "user-id": 75,
+    "username": "creator075",
+    "name": "Ethan Ali",
+    "bio": "Books, good food, and slow weekends.",
+    "followers": 10258,
+    "followings": 386,
+    "profile": "https://example.com/creator075",
+    "posts": "users/creator075.json"
+  },
+  {
+    "user-id": 76,
+    "username": "creator076",
+    "name": "Ava Ali",
+    "bio": "Photographer | collecting stories everywhere.",
+    "followers": 10395,
+    "followings": 415,
+    "profile": "https://example.com/creator076",
+    "posts": "users/creator076.json"
+  },
+  {
+    "user-id": 77,
+    "username": "creator077",
+    "name": "Leo Ali",
+    "bio": "Here for the colors and the curious.",
+    "followers": 10532,
+    "followings": 444,
+    "profile": "https://example.com/creator077",
+    "posts": "users/creator077.json"
+  },
+  {
+    "user-id": 78,
+    "username": "creator078",
+    "name": "Zara Ali",
+    "bio": "Daily inspiration from my corner of the world.",
+    "followers": 10669,
+    "followings": 473,
+    "profile": "https://example.com/creator078",
+    "posts": "users/creator078.json"
+  },
+  {
+    "user-id": 79,
+    "username": "creator079",
+    "name": "Kai Ali",
+    "bio": "Design, nature, and everything in between.",
+    "followers": 10806,
+    "followings": 502,
+    "profile": "https://example.com/creator079",
+    "posts": "users/creator079.json"
+  },
+  {
+    "user-id": 80,
+    "username": "creator080",
+    "name": "Nina Ali",
+    "bio": "Finding beauty in the everyday.",
+    "followers": 10943,
+    "followings": 531,
+    "profile": "https://example.com/creator080",
+    "posts": "users/creator080.json"
+  },
+  {
+    "user-id": 81,
+    "username": "creator081",
+    "name": "Alex Reed",
+    "bio": "Sharing small moments and big adventures.",
+    "followers": 11080,
+    "followings": 560,
+    "profile": "https://example.com/creator081",
+    "posts": "users/creator081.json"
+  },
+  {
+    "user-id": 82,
+    "username": "creator082",
+    "name": "Maya Reed",
+    "bio": "Making things, learning as I go.",
+    "followers": 11217,
+    "followings": 589,
+    "profile": "https://example.com/creator082",
+    "posts": "users/creator082.json"
+  },
+  {
+    "user-id": 83,
+    "username": "creator083",
+    "name": "Noah Reed",
+    "bio": "Coffee, creativity, and a little sunshine.",
+    "followers": 11354,
+    "followings": 618,
+    "profile": "https://example.com/creator083",
+    "posts": "users/creator083.json"
+  },
+  {
+    "user-id": 84,
+    "username": "creator084",
+    "name": "Sofia Reed",
+    "bio": "Exploring new places one day at a time.",
+    "followers": 11491,
+    "followings": 647,
+    "profile": "https://example.com/creator084",
+    "posts": "users/creator084.json"
+  },
+  {
+    "user-id": 85,
+    "username": "creator085",
+    "name": "Ethan Reed",
+    "bio": "Books, good food, and slow weekends.",
+    "followers": 11628,
+    "followings": 676,
+    "profile": "https://example.com/creator085",
+    "posts": "users/creator085.json"
+  },
+  {
+    "user-id": 86,
+    "username": "creator086",
+    "name": "Ava Reed",
+    "bio": "Photographer | collecting stories everywhere.",
+    "followers": 11765,
+    "followings": 705,
+    "profile": "https://example.com/creator086",
+    "posts": "users/creator086.json"
+  },
+  {
+    "user-id": 87,
+    "username": "creator087",
+    "name": "Leo Reed",
+    "bio": "Here for the colors and the curious.",
+    "followers": 11902,
+    "followings": 734,
+    "profile": "https://example.com/creator087",
+    "posts": "users/creator087.json"
+  },
+  {
+    "user-id": 88,
+    "username": "creator088",
+    "name": "Zara Reed",
+    "bio": "Daily inspiration from my corner of the world.",
+    "followers": 12039,
+    "followings": 763,
+    "profile": "https://example.com/creator088",
+    "posts": "users/creator088.json"
+  },
+  {
+    "user-id": 89,
+    "username": "creator089",
+    "name": "Kai Reed",
+    "bio": "Design, nature, and everything in between.",
+    "followers": 12176,
+    "followings": 792,
+    "profile": "https://example.com/creator089",
+    "posts": "users/creator089.json"
+  },
+  {
+    "user-id": 90,
+    "username": "creator090",
+    "name": "Nina Reed",
+    "bio": "Finding beauty in the everyday.",
+    "followers": 12313,
+    "followings": 821,
+    "profile": "https://example.com/creator090",
+    "posts": "users/creator090.json"
+  },
+  {
+    "user-id": 91,
+    "username": "creator091",
+    "name": "Alex Shah",
+    "bio": "Sharing small moments and big adventures.",
+    "followers": 12450,
+    "followings": 850,
+    "profile": "https://example.com/creator091",
+    "posts": "users/creator091.json"
+  },
+  {
+    "user-id": 92,
+    "username": "creator092",
+    "name": "Maya Shah",
+    "bio": "Making things, learning as I go.",
+    "followers": 12587,
+    "followings": 879,
+    "profile": "https://example.com/creator092",
+    "posts": "users/creator092.json"
+  },
+  {
+    "user-id": 93,
+    "username": "creator093",
+    "name": "Noah Shah",
+    "bio": "Coffee, creativity, and a little sunshine.",
+    "followers": 12724,
+    "followings": 908,
+    "profile": "https://example.com/creator093",
+    "posts": "users/creator093.json"
+  },
+  {
+    "user-id": 94,
+    "username": "creator094",
+    "name": "Sofia Shah",
+    "bio": "Exploring new places one day at a time.",
+    "followers": 12861,
+    "followings": 937,
+    "profile": "https://example.com/creator094",
+    "posts": "users/creator094.json"
+  },
+  {
+    "user-id": 95,
+    "username": "creator095",
+    "name": "Ethan Shah",
+    "bio": "Books, good food, and slow weekends.",
+    "followers": 12998,
+    "followings": 966,
+    "profile": "https://example.com/creator095",
+    "posts": "users/creator095.json"
+  },
+  {
+    "user-id": 96,
+    "username": "creator096",
+    "name": "Ava Shah",
+    "bio": "Photographer | collecting stories everywhere.",
+    "followers": 13135,
+    "followings": 995,
+    "profile": "https://example.com/creator096",
+    "posts": "users/creator096.json"
+  },
+  {
+    "user-id": 97,
+    "username": "creator097",
+    "name": "Leo Shah",
+    "bio": "Here for the colors and the curious.",
+    "followers": 13272,
+    "followings": 104,
+    "profile": "https://example.com/creator097",
+    "posts": "users/creator097.json"
+  },
+  {
+    "user-id": 98,
+    "username": "creator098",
+    "name": "Zara Shah",
+    "bio": "Daily inspiration from my corner of the world.",
+    "followers": 13409,
+    "followings": 133,
+    "profile": "https://example.com/creator098",
+    "posts": "users/creator098.json"
+  },
+  {
+    "user-id": 99,
+    "username": "creator099",
+    "name": "Kai Shah",
+    "bio": "Design, nature, and everything in between.",
+    "followers": 13546,
+    "followings": 162,
+    "profile": "https://example.com/creator099",
+    "posts": "users/creator099.json"
+  },
+  {
+    "user-id": 100,
+    "username": "creator100",
+    "name": "Nina Shah",
+    "bio": "Finding beauty in the everyday.",
+    "followers": 13683,
+    "followings": 191,
+    "profile": "https://example.com/creator100",
+    "posts": "users/creator100.json"
+  }
+]

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile · Instagram</title>
+  <link rel="stylesheet" href="assets/css/profile.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="index.html">Instagram</a><a href="index.html">Feed</a>
+    </nav>
+  </header>
+  <main>
+    <section class="profile" id="profile">
+      <div class="avatar">
+        <span>…</span>
+      </div>
+      <div class="message">
+        Loading profile…
+      </div>
+    </section>
+    <div class="tabs">
+      <span>POSTS</span>
+    </div>
+    <section class="grid" id="posts" aria-label="User posts"></section>
+  </main>
+  <div class="list-modal" id="list-modal" role="dialog" aria-modal="true" aria-label="User list">
+    <section class="list-card">
+      <header>
+        <strong id="list-title"></strong><button id="list-close" aria-label="Close">×</button>
+      </header>
+      <div id="list-items"></div>
+    </section>
+  </div>
+  <div class="modal" id="post-modal" role="dialog" aria-modal="true" aria-label="Post details">
+    <div class="modal-card">
+      <button class="modal-close" aria-label="Close">×</button><button class="modal-nav modal-prev" aria-label="Previous post">‹</button><img class="modal-image" alt=""><button class="modal-nav modal-next" aria-label="Next post">›</button>
+      <div class="modal-details">
+        <div class="modal-user"></div>
+        <div class="modal-caption"></div>
+        <div class="modal-stats"></div>
+      </div>
+    </div>
+  </div>
+  <script src="assets/js/profile.js" defer></script>
+</body>
+</html>

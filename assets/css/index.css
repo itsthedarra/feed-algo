@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #fafafa;
+  color: #262626;
+  font: 14px/1.45 Arial, sans-serif;
+}
+header {
+  height: 62px;
+  background: #fff;
+  border-bottom: 1px solid #dbdbdb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.brand {
+  width: min(100% - 32px, 975px);
+  font: italic  bold 25px Georgia, serif;
+}
+main {
+  width: min(100% - 24px, 470px);
+  margin: 28px auto;
+}
+.post {
+  background: white;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+.post-head {
+  height: 58px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+}
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  color: white;
+  font-weight: bold;
+  background: linear-gradient(135deg,#fdc468,#e1306c,#833ab4);
+  flex:none;
+}
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.username {
+  font-weight: 700;
+}
+.username a {
+  color: #262626;
+  text-decoration: none;
+}
+.location {
+  color: #737373;
+  font-size: 12px;
+  margin-top: 2px;
+}
+.more {
+  margin-left: auto;
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+.photo {
+  aspect-ratio: 1 / 1;
+  display: grid;
+  place-items: center;
+  font-size: 100px;
+}
+.actions {
+  display: flex;
+  gap: 15px;
+  padding: 11px 13px 4px;
+  font-size: 24px;
+}
+.save {
+  margin-left: auto;
+}
+.likes, .caption, .time {
+  padding: 0 13px;
+}
+.likes {
+  font-weight: 700;
+  margin: 2px 0 5px;
+}
+.caption {
+  margin-bottom: 9px;
+}
+.time {
+  color: #8e8e8e;
+  font-size: 10px;
+  text-transform: uppercase;
+  padding-bottom: 13px;
+}
+@media (max-width: 520px) {
+  header {
+    height: 54px;
+  }
+  main {
+    width: 100%;
+    margin: 0 auto;
+  }
+  .post {
+    border-radius: 0;
+    border-left: 0;
+    border-right: 0;
+    margin-bottom: 12px;
+  }
+}
